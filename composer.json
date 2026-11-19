@@ -1,0 +1,34 @@
+{
+  "name": "sercanesiktas/tr-metin",
+  "description": "Türkçe metin için büyük/küçük harf, başlık, slug ve alfabetik sıralama. PHP'nin i/ı/İ/I tuzaklarını giderir.",
+  "type": "library",
+  "license": "MIT",
+  "keywords": [
+    "turkish",
+    "türkçe",
+    "string",
+    "slug",
+    "collation",
+    "mbstring"
+  ],
+  "authors": [
+    {
+      "name": "Sercan Eşiktaş"
+    }
+  ],
+  "require": {
+    "php": ">=8.1",
+    "ext-mbstring": "*"
+  },
+  "suggest": {
+    "ext-intl": "Testlerde sıralamayı ICU Collator ile karşılaştırmak için"
+  },
+  "autoload": {
+    "psr-4": {
+      "TrMetin\\": "src/"
+    }
+  },
+  "scripts": {
+    "test": "php tests/run.php"
+  }
+}
